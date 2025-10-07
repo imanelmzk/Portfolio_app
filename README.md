@@ -9,7 +9,7 @@ Projet de création d’un mini-app portfolio personnel.
 - Mise en avant de projets (liens vers GitHub)
 
 ## Aperçu
-![screenshot](img/app.png)
+![screenshot](portfolio_app/img/app.png)
 
 ## Objectif d’apprentissage
 - Structurer une app en plusieurs sections
